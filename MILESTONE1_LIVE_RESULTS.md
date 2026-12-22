@@ -40,22 +40,25 @@ not current player counts.
 - Entries returned: 100
 - Successful parsing: Yes
 - Ranking fetches in database snapshot: 1
-
-Hourly ranking collection has not yet been demonstrated.
+- The single ranking fetch corresponds to the manual `collect --once --ranking` invocation.
+- Hourly ranking scheduling is NOT implemented in the current `collect --loop` path. The `--ranking` CLI flag fetches a ranking once at startup; it does not schedule hourly fetches. The documented hourly policy therefore remains outstanding work.
 
 ## Continuous collection
 
-- Start: 2026-12-20 13:48:29 UTC
-- Latest reported cycle: 2026-12-22 14:44:36 UTC
-- Elapsed: approximately 48 hours 56 minutes
-- Complete successful log cycles: 585
-- Failed or incomplete log cycles: 0
-- Successful readings per cycle: 4
+- Start: 2026-12-20 13:48:29.571113 UTC
+- Latest uploaded cycle: 2026-12-22 15:15:32.978441 UTC
+- Elapsed: approximately 49 hours 27 minutes
+- Complete successful continuous log cycles: 588
+- Failed or incomplete continuous log cycles: 0
+- Successful readings per continuous cycle: 4
+- Expected continuous player readings: 2,352
 
-Expected readings from these 585 cycles: 2340.
+The uploaded collector log contains 588 lines, and all 588 match
+`attempted: 4, ok: 4, failed: 0`.
 
 ## AWS resources
 Observed on 2026-12-22:
+- Instance: t3.small
 - RAM used: 203 MiB
 - RAM available: 1.5 GiB
 - Disk used: 1.8 GiB / 20 GiB
@@ -73,17 +76,20 @@ Integrity check: OK
 | ranking_entry | 100 |
 | ranking_fetch | 1 |
 
-Note: Database collection runs exceed the 585 continuous
-collector log cycles. Reconcile the additional four runs
-against earlier probe and one-shot collection operations.
-
-## Outstanding work
-1. Reconcile database records with collection logs.
-2. Verify ranking scheduling.
-3. Migrate SQLite data losslessly to PostgreSQL.
-4. Implement and test FastAPI.
-5. Implement historical aggregation.
-6. Prepare Docker Compose deployment.
+Reconciliation:
+- 588 continuous log cycles account for 2,352 player readings.
+- The database contains 589 collector runs and 2,356 player readings.
+- The additional one run and four readings correspond to the earlier manual `collect --once --ranking` run performed before continuous collection.
+- The one ranking fetch and its 100 entries were produced by that manual ranking invocation.
 
 Do not delete or modify the original SQLite production database
-until PostgreSQL migration and reconciliation are verified.
+until PostgreSQL migration and row-level reconciliation are verified.
+
+## Outstanding work
+1. Implement hourly ranking scheduling in continuous mode, or explicitly revise the documented policy.
+2. Migrate SQLite data losslessly to PostgreSQL.
+3. Implement and test FastAPI.
+4. Implement historical aggregation jobs.
+5. Prepare Docker Compose deployment and recovery documentation.
+6. Reconcile row counts and representative records after migration.
+
