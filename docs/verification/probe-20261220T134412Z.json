@@ -1,0 +1,359 @@
+{
+  "started_at": "2026-12-20T13:43:38.773184Z",
+  "api_base": "https://api.steampowered.com",
+  "store_base": "https://store.steampowered.com",
+  "apps": [
+    {
+      "app_id": 1465360,
+      "expected_name_contains": "SnowRunner",
+      "note": "SnowRunner",
+      "store_status": "OK",
+      "store_http": 200,
+      "store_name": "SnowRunner",
+      "name_matches": true,
+      "store_headers": {
+        "Server": "nginx",
+        "Content-Type": "application/json; charset=utf-8",
+        "Cache-Control": "public,max-age=3600",
+        "Expires": "Sun, 20 Dec 2026 14:43:38 GMT",
+        "Date": "Sun, 20 Dec 2026 13:43:39 GMT"
+      },
+      "readings": [
+        {
+          "observed_at": "2026-12-20T13:43:39.099704Z",
+          "status": "OK",
+          "player_count": 6173,
+          "latency_ms": 331,
+          "http_status": 200,
+          "raw": "{\"response\":{\"player_count\":6173,\"result\":1}}"
+        },
+        {
+          "observed_at": "2026-12-20T13:43:41.434142Z",
+          "status": "OK",
+          "player_count": 6173,
+          "latency_ms": 29,
+          "http_status": 200,
+          "raw": "{\"response\":{\"player_count\":6173,\"result\":1}}"
+        },
+        {
+          "observed_at": "2026-12-20T13:43:43.466089Z",
+          "status": "OK",
+          "player_count": 6173,
+          "latency_ms": 25,
+          "http_status": 200,
+          "raw": "{\"response\":{\"player_count\":6173,\"result\":1}}"
+        }
+      ]
+    },
+    {
+      "app_id": 1091500,
+      "expected_name_contains": "Cyberpunk 2077",
+      "note": "Cyberpunk 2077",
+      "store_status": "OK",
+      "store_http": 200,
+      "store_name": "Cyberpunk 2077",
+      "name_matches": true,
+      "store_headers": {
+        "Server": "nginx",
+        "Content-Type": "application/json; charset=utf-8",
+        "Cache-Control": "public,max-age=3600",
+        "Expires": "Sun, 20 Dec 2026 14:43:44 GMT",
+        "Date": "Sun, 20 Dec 2026 13:43:44 GMT"
+      },
+      "readings": [
+        {
+          "observed_at": "2026-12-20T13:43:44.778101Z",
+          "status": "OK",
+          "player_count": 68712,
+          "latency_ms": 50,
+          "http_status": 200,
+          "raw": "{\"response\":{\"player_count\":68712,\"result\":1}}"
+        },
+        {
+          "observed_at": "2026-12-20T13:43:46.830885Z",
+          "status": "OK",
+          "player_count": 68712,
+          "latency_ms": 25,
+          "http_status": 200,
+          "raw": "{\"response\":{\"player_count\":68712,\"result\":1}}"
+        },
+        {
+          "observed_at": "2026-12-20T13:43:48.859309Z",
+          "status": "OK",
+          "player_count": 68712,
+          "latency_ms": 46,
+          "http_status": 200,
+          "raw": "{\"response\":{\"player_count\":68712,\"result\":1}}"
+        }
+      ]
+    },
+    {
+      "app_id": 271590,
+      "expected_name_contains": "Grand Theft Auto V",
+      "note": "GTA V Legacy (unlisted on store)",
+      "store_status": "OK",
+      "store_http": 200,
+      "store_name": "Grand Theft Auto V Legacy",
+      "name_matches": true,
+      "store_headers": {
+        "Server": "nginx",
+        "Content-Type": "application/json; charset=utf-8",
+        "Cache-Control": "public,max-age=3600",
+        "Expires": "Sun, 20 Dec 2026 14:43:50 GMT",
+        "Date": "Sun, 20 Dec 2026 13:43:50 GMT"
+      },
+      "readings": [
+        {
+          "observed_at": "2026-12-20T13:43:50.378697Z",
+          "status": "OK",
+          "player_count": 73653,
+          "latency_ms": 22,
+          "http_status": 200,
+          "raw": "{\"response\":{\"player_count\":73653,\"result\":1}}"
+        },
+        {
+          "observed_at": "2026-12-20T13:43:52.403506Z",
+          "status": "OK",
+          "player_count": 73653,
+          "latency_ms": 23,
+          "http_status": 200,
+          "raw": "{\"response\":{\"player_count\":73653,\"result\":1}}"
+        },
+        {
+          "observed_at": "2026-12-20T13:43:54.429321Z",
+          "status": "OK",
+          "player_count": 73283,
+          "latency_ms": 42,
+          "http_status": 200,
+          "raw": "{\"response\":{\"player_count\":73283,\"result\":1}}"
+        }
+      ]
+    },
+    {
+      "app_id": 3240220,
+      "expected_name_contains": "Grand Theft Auto V",
+      "note": "GTA V Enhanced",
+      "store_status": "OK",
+      "store_http": 200,
+      "store_name": "Grand Theft Auto V Enhanced",
+      "name_matches": true,
+      "store_headers": {
+        "Server": "nginx",
+        "Content-Type": "application/json; charset=utf-8",
+        "Cache-Control": "public,max-age=3600",
+        "Expires": "Sun, 20 Dec 2026 13:49:20 GMT",
+        "Date": "Sun, 20 Dec 2026 13:43:55 GMT"
+      },
+      "readings": [
+        {
+          "observed_at": "2026-12-20T13:43:55.815968Z",
+          "status": "OK",
+          "player_count": 98490,
+          "latency_ms": 118,
+          "http_status": 200,
+          "raw": "{\"response\":{\"player_count\":98490,\"result\":1}}"
+        },
+        {
+          "observed_at": "2026-12-20T13:43:57.936688Z",
+          "status": "OK",
+          "player_count": 98490,
+          "latency_ms": 40,
+          "http_status": 200,
+          "raw": "{\"response\":{\"player_count\":98490,\"result\":1}}"
+        },
+        {
+          "observed_at": "2026-12-20T13:43:59.979425Z",
+          "status": "OK",
+          "player_count": 98490,
+          "latency_ms": 58,
+          "http_status": 200,
+          "raw": "{\"response\":{\"player_count\":98490,\"result\":1}}"
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "players_endpoint_no_key": "VERIFIED",
+    "app_ids_match_store_names": "VERIFIED",
+    "invalid_app_not_ok": "VERIFIED",
+    "cadence_test_clean": "VERIFIED",
+    "ranking_endpoint_parsed": "VERIFIED"
+  },
+  "invalid_app": {
+    "app_id": 999999999,
+    "status": "ERROR",
+    "http_status": 404,
+    "player_count": null,
+    "raw": "{\"response\":{\"result\":42}}"
+  },
+  "cadence_test": {
+    "app_id": 1465360,
+    "requested": 20,
+    "spacing_s": 0.5,
+    "completed": 20,
+    "stop_reason": null,
+    "sequence": [
+      {
+        "i": 0,
+        "status": "OK",
+        "http_status": 200,
+        "latency_ms": 38
+      },
+      {
+        "i": 1,
+        "status": "OK",
+        "http_status": 200,
+        "latency_ms": 70
+      },
+      {
+        "i": 2,
+        "status": "OK",
+        "http_status": 200,
+        "latency_ms": 32
+      },
+      {
+        "i": 3,
+        "status": "OK",
+        "http_status": 200,
+        "latency_ms": 28
+      },
+      {
+        "i": 4,
+        "status": "OK",
+        "http_status": 200,
+        "latency_ms": 22
+      },
+      {
+        "i": 5,
+        "status": "OK",
+        "http_status": 200,
+        "latency_ms": 49
+      },
+      {
+        "i": 6,
+        "status": "OK",
+        "http_status": 200,
+        "latency_ms": 30
+      },
+      {
+        "i": 7,
+        "status": "OK",
+        "http_status": 200,
+        "latency_ms": 78
+      },
+      {
+        "i": 8,
+        "status": "OK",
+        "http_status": 200,
+        "latency_ms": 28
+      },
+      {
+        "i": 9,
+        "status": "OK",
+        "http_status": 200,
+        "latency_ms": 32
+      },
+      {
+        "i": 10,
+        "status": "OK",
+        "http_status": 200,
+        "latency_ms": 36
+      },
+      {
+        "i": 11,
+        "status": "OK",
+        "http_status": 200,
+        "latency_ms": 30
+      },
+      {
+        "i": 12,
+        "status": "OK",
+        "http_status": 200,
+        "latency_ms": 40
+      },
+      {
+        "i": 13,
+        "status": "OK",
+        "http_status": 200,
+        "latency_ms": 34
+      },
+      {
+        "i": 14,
+        "status": "OK",
+        "http_status": 200,
+        "latency_ms": 26
+      },
+      {
+        "i": 15,
+        "status": "OK",
+        "http_status": 200,
+        "latency_ms": 22
+      },
+      {
+        "i": 16,
+        "status": "OK",
+        "http_status": 200,
+        "latency_ms": 34
+      },
+      {
+        "i": 17,
+        "status": "OK",
+        "http_status": 200,
+        "latency_ms": 23
+      },
+      {
+        "i": 18,
+        "status": "OK",
+        "http_status": 200,
+        "latency_ms": 34
+      },
+      {
+        "i": 19,
+        "status": "OK",
+        "http_status": 200,
+        "latency_ms": 28
+      }
+    ]
+  },
+  "ranking": {
+    "status": "OK",
+    "http_status": 200,
+    "entries": 100,
+    "top5": [
+      {
+        "rank": 1,
+        "app_id": 730,
+        "peak_in_game": 1320202
+      },
+      {
+        "rank": 2,
+        "app_id": 578080,
+        "peak_in_game": 842443
+      },
+      {
+        "rank": 3,
+        "app_id": 570,
+        "peak_in_game": 867155
+      },
+      {
+        "rank": 4,
+        "app_id": 431960,
+        "peak_in_game": 123917
+      },
+      {
+        "rank": 5,
+        "app_id": 2694490,
+        "peak_in_game": 571484
+      }
+    ],
+    "raw_head": "{\"response\":{\"rollup_date\":1797638400,\"ranks\":[{\"rank\":1,\"appid\":730,\"last_week_rank\":1,\"peak_in_game\":1320202},{\"rank\":2,\"appid\":578080,\"last_week_rank\":2,\"peak_in_game\":842443},{\"rank\":3,\"appid\":570,\"last_week_rank\":3,\"peak_in_game\":867155},{\"rank\":4,\"appid\":431960,\"last_week_rank\":4,\"peak_in_game\":123917},{\"rank\":5,\"appid\":2694490,\"last_week_rank\":5,\"peak_in_game\":571484},{\"rank\":6,\"appid\":4262460,\"last_week_rank\":6,\"peak_in_game\":410341},{\"rank\":7,\"appid\":1422450,\"last_week_rank\":7,\"peak_in_game\":201369},{\"rank\":8,\"appid\":1172470,\"last_week_rank\":8,\"peak_in_game\":209205},{\"rank\":9,\"appid\":2868840,\"last_week_rank\":10,\"peak_in_game\":122776},{\"rank\":10,\"appid\":236390,\"last_week_rank\":13,\"peak_in_game\":117422},{\"rank\":11,\"appid\":359550,\"last_week_rank\":12,\"peak_in_game\":85605},{\"rank\":12,\"appid\":1938090,\"last_week_rank\":15,\"peak_in_game\":91438},{\"rank\":13,\"appid\":2767030,\"last_week_rank\":17,\"peak_in_game\":74516},{\"rank\":14,\"appid\":3240220,\"last_week_rank\":16,\"peak_in_game\":106815},{\"rank\":15,\"appid\":413150,\"last_week_rank\":27,\"peak_in_game\":105881},{\"rank\":16,\"appid\":230410,\"last_week_rank\":14,\"peak_in_game\":91926},{\"rank\":17,\"appid\":322170,\"last_week_rank\":19,\"peak_in_game\":59975},{\"rank\":18,\"appid\":252490,\"last_week_rank\":25,\"peak_in_game\":135967},{\"rank\":19,\"appid\":381210,\"last_week_rank\":18,\"peak_in_game\":56546},{\"rank\":20,\"appid\":4150720,\"last_week_rank\":11,\"peak_in_game\":41878},{\"rank\":21,\"appid\":550,\"last_week_rank\":34,\"peak_in_game\":58438},{\"rank\":22,\"appid\":2357570,\"last_week_rank\":21,\"peak_in_game\":53077},{\"rank\":23,\"appid\":1973530,\"last_week_rank\":23,\"peak_in_game\":58511},{\"rank\":24,\"appid\":1174180,\"last_week_rank\":22,\"peak_in_game\":70061},{\"rank\":25,\"appid\":105600,\"last_week_rank\":30,\"peak_in_game\":48832},{\"rank\":26,\"appid\":1091500,\"last_week_rank\":20,\"peak_in_game\":69291},{\"rank\":27,\"appid\":553850,\"last_week_rank\":24,\"peak_in_game\":50391},{\"rank\":28,\"appid\":1030300,\"last_week_rank\":9,\"peak_in_game\":58409},{\"rank\":29,\"appid\":440,\"last_week_rank\":26,\"peak",
+    "headers": {
+      "Server": "nginx",
+      "Content-Type": "application/json; charset=UTF-8",
+      "Expires": "Sun, 20 Dec 2026 13:44:12 GMT",
+      "Cache-Control": "max-age=0, no-cache, no-store",
+      "Date": "Sun, 20 Dec 2026 13:44:12 GMT"
+    }
+  },
+  "finished_at": "2026-12-20T13:44:12.478024Z"
+}
